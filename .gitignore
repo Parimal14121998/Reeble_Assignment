@@ -1,0 +1,14 @@
+highlight_reel.mp4
+.venv/
+frames/
+frames1/
+yolo/
+output_test.mp4
+reeble2.mp4
+Reeble_input_video.mp4
+clips/
+clips_list.txt
+.idea/
+__pycache__/
+
+
